@@ -1,3 +1,18 @@
+<sub>[Home](Home) › Product Guides › [User Manual](User-Manual) › **DeepIntel**</sub>
+
+<details>
+<summary><strong>On this page</strong></summary>
+
+- [AI Workspace](#ai-workspace)
+  - [Nexus Conversation Controls](#nexus-conversation-controls)
+  - [Message Actions](#message-actions)
+  - [History, Streaming, And Recovery](#history-streaming-and-recovery)
+  - [Kill Chain](#kill-chain)
+- [AI Chat and Summary](#ai-chat-and-summary)
+- [Chatbot and Report Conversation Flow](#chatbot-and-report-conversation-flow)
+
+</details>
+
 DeepIntel covers the AI features of Orion: the AI Workspace with Nexus chat and the Kill Chain view, report chat and AI summaries, and the conversation behaviors that apply to both. AI features are available only when the deployment enables the AI endpoint and the account's role and licenses allow it.
 
 ## AI Workspace
@@ -216,6 +231,4 @@ Covered user-visible behavior includes:
 
 <sub>Report-level chatbot workflow used for conversational follow-up on an opened record.</sub>
 
----
-
-← Previous: [Orion Leaks](Orion-Leaks) · Next: [Platform Help Manual](Platform-Help-Manual) →
+<table width="100%"><tr><td width="50%" align="left" valign="top"><sub>Previous</sub><br><a href="Orion-Leaks"><strong>← Orion Leaks</strong></a></td><td width="50%" align="right" valign="top"><sub>Next</sub><br><a href="Platform-Help-Manual"><strong>Platform Help Manual →</strong></a></td></tr></table>

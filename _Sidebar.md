@@ -1,6 +1,6 @@
-**[Orion Documentations](Home)**
+### [Orion Documentation](Home)
 
-**Platform and Company**
+**🏢 Platform and Company**
 
 <details>
 <summary><a href="Company-and-Product-Scope">Company and Product Scope</a></summary>
@@ -56,15 +56,70 @@
 
 </details>
 
-**Product Guides**
+**📘 Product Guides**
 
 <details>
 <summary><a href="User-Manual">User Manual</a></summary>
 
-- **[Orion Core](Orion-Core)**
-- **[Orion Mail](Orion-Mail)**
-- **[Orion Leaks](Orion-Leaks)**
-- **[DeepIntel](DeepIntel)**
+<details>
+<summary><a href="Orion-Core">Orion Core</a></summary>
+
+- [About This Guide](Orion-Core#about-this-guide)
+- [Access and Entry Points](Orion-Core#access-and-entry-points)
+- [Main Application Layout](Orion-Core#main-application-layout)
+- [Global Search Workflow](Orion-Core#global-search-workflow)
+- [Homepage](Orion-Core#homepage)
+- [Analytics and Result Insights](Orion-Core#analytics-and-result-insights)
+- [Navigation Reference](Orion-Core#navigation-reference)
+- [Indexed Investigation Modules](Orion-Core#indexed-investigation-modules)
+- [Stealer Logs](Orion-Core#stealer-logs)
+- [Live Lookup and Scan Modules](Orion-Core#live-lookup-and-scan-modules)
+- [Graph Investigation Modules](Orion-Core#graph-investigation-modules)
+- [Result and Report Workflows](Orion-Core#result-and-report-workflows)
+- [Links, Support, and External Navigation](Orion-Core#links-support-and-external-navigation)
+- [Profile, Tenant, and Alert Workflows](Orion-Core#profile-tenant-and-alert-workflows)
+- [User and Tenant Administration](Orion-Core#user-and-tenant-administration)
+- [System Administration](Orion-Core#system-administration)
+- [Detailed UI Coverage Appendix](Orion-Core#detailed-ui-coverage-appendix)
+- [Practical Workflows](Orion-Core#practical-workflows)
+- [Notes and Limitations](Orion-Core#notes-and-limitations)
+
+</details>
+
+<details>
+<summary><a href="Orion-Mail">Orion Mail</a></summary>
+
+- [Sign in and set up your mailbox](Orion-Mail#sign-in-and-set-up-your-mailbox)
+- [Find your way around Inbox](Orion-Mail#find-your-way-around-inbox)
+- [Create a disposable email](Orion-Mail#create-a-disposable-email)
+- [Use your disposable address](Orion-Mail#use-your-disposable-address)
+- [Write and send an email](Orion-Mail#write-and-send-an-email)
+- [Read, reply, and forward](Orion-Mail#read-reply-and-forward)
+- [Attachments and drafts](Orion-Mail#attachments-and-drafts)
+- [Find and organise messages](Orion-Mail#find-and-organise-messages)
+- [Settings and Messenger](Orion-Mail#settings-and-messenger)
+- [Delete a disposable address](Orion-Mail#delete-a-disposable-address)
+- [Recovery and troubleshooting](Orion-Mail#recovery-and-troubleshooting)
+
+</details>
+
+<details>
+<summary><a href="Orion-Leaks">Orion Leaks</a></summary>
+
+- [Open Orion Leaks](Orion-Leaks#open-orion-leaks)
+- [Enable or Disable the Portal](Orion-Leaks#enable-or-disable-the-portal)
+- [Scope](Orion-Leaks#scope)
+
+</details>
+
+<details>
+<summary><a href="DeepIntel">DeepIntel</a></summary>
+
+- [AI Workspace](DeepIntel#ai-workspace)
+- [AI Chat and Summary](DeepIntel#ai-chat-and-summary)
+- [Chatbot and Report Conversation Flow](DeepIntel#chatbot-and-report-conversation-flow)
+
+</details>
 
 </details>
 
@@ -156,7 +211,7 @@
 
 </details>
 
-**Security and Governance**
+**🛡️ Security and Governance**
 
 <details>
 <summary><a href="Security-Documentation">Security Documentation</a></summary>
@@ -203,7 +258,7 @@
 
 </details>
 
-**API Docs**
+**🔌 API Docs**
 
 <details>
 <summary><a href="Swagger-API-Reference">Swagger API Reference</a></summary>

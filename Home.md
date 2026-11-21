@@ -1,30 +1,16 @@
+<p align="center"><img src="https://raw.githubusercontent.com/Orion-Intelligence/Orion-Intelligence-Solution/main/docs/_static/readme-homepage.png" alt="Orion Platform" width="100%"></p>
+
+<p align="center">
+
+![Build](https://github.com/Orion-Intelligence/Orion-Intelligence-Solution/raw/badges/build.svg) ![Tests](https://github.com/Orion-Intelligence/Orion-Intelligence-Solution/raw/badges/test.svg) [![Web App](https://img.shields.io/uptimerobot/status/m802042352-33d9c489257791a41a505a06?label=web%20app&logo=googlechrome)](https://stats.uptimerobot.com/xV0BS3KMq7) [![Docs](https://img.shields.io/uptimerobot/status/m802042420-50c04caf485479764330029b?label=docs&logo=readthedocs)](https://stats.uptimerobot.com/xV0BS3KMq7) [![Security](https://github.com/Orion-Intelligence/Orion-Intelligence-Solution/raw/badges/security.svg)](https://github.com/Orion-Intelligence/Orion-Intelligence/actions/workflows/security.yml) [![MDN HTTP Observatory](https://img.shields.io/badge/observatory-A%2B-brightgreen)](https://developer.mozilla.org/en-US/observatory/analyze?host=try.orionintelligence.org) [![Security Headers](https://img.shields.io/badge/security%20headers-A%2B-brightgreen)](https://securityheaders.com/?q=https%3A%2F%2Ftry.orionintelligence.org%2F&followRedirects=on) [![SSLLabs](https://img.shields.io/static/v1?label=SSLLabs&message=A%2B&color=brightgreen)](https://www.ssllabs.com/ssltest/analyze.html?d=try.orionintelligence.org&latest) [![PageSpeed Insights](https://img.shields.io/badge/PageSpeed%20Insights-100%25-brightgreen)](https://pagespeed.web.dev/analysis/https-orion-genesistechnologies-org/hfe5h3u485?form_factor=desktop) [![Lighthouse Performance](https://img.shields.io/badge/Lighthouse%20Performance-Run%20Artifacts-blue)](https://github.com/Orion-Intelligence/Orion-Intelligence/actions/workflows/build.yml) [![Coverage](https://github.com/Orion-Intelligence/Orion-Intelligence-Solution/raw/badges/coverage.svg)](https://github.com/Orion-Intelligence/Orion-Intelligence/actions/workflows/test.yml?query=branch%3Atrusted-main)
+
+</p>
+
 Welcome to the Orion Platform Documentation.
 
-**Platform and Company:**
+<table width="100%">
+<tr><td width="50%" valign="top"><h3>🏢 Platform and Company</h3><ul><li><a href="Company-and-Product-Scope"><strong>Company and Product Scope</strong></a></li><li><a href="Orion-Platform"><strong>Orion Platform</strong></a></li><li><a href="Introduction-To-Modules"><strong>Introduction To Modules</strong></a></li></ul></td><td width="50%" valign="top"><h3>📘 Product Guides</h3><ul><li><a href="User-Manual"><strong>User Manual</strong></a><ul><li><a href="Orion-Core">Orion Core</a></li><li><a href="Orion-Mail">Orion Mail</a></li><li><a href="Orion-Leaks">Orion Leaks</a></li><li><a href="DeepIntel">DeepIntel</a></li></ul></li><li><a href="Platform-Help-Manual"><strong>Platform Help Manual</strong></a></li><li><a href="Developer-Documentation"><strong>Developer Documentation</strong></a></li></ul></td></tr>
+<tr><td width="50%" valign="top"><h3>🛡️ Security and Governance</h3><ul><li><a href="Security-Documentation"><strong>Security Documentation</strong></a></li><li><a href="Organizational-Security-Policies"><strong>Organizational Security Policies</strong></a></li></ul></td><td width="50%" valign="top"><h3>🔌 API Docs</h3><ul><li><a href="Swagger-API-Reference"><strong>Swagger API Reference</strong></a></li></ul></td></tr>
+</table>
 
-- [Company and Product Scope](Company-and-Product-Scope)
-- [Orion Platform](Orion-Platform)
-- [Introduction To Modules](Introduction-To-Modules)
-
-**Product Guides:**
-
-- [User Manual](User-Manual)
-  - [Orion Core](Orion-Core)
-  - [Orion Mail](Orion-Mail)
-  - [Orion Leaks](Orion-Leaks)
-  - [DeepIntel](DeepIntel)
-- [Platform Help Manual](Platform-Help-Manual)
-- [Developer Documentation](Developer-Documentation)
-
-**Security and Governance:**
-
-- [Security Documentation](Security-Documentation)
-- [Organizational Security Policies](Organizational-Security-Policies)
-
-**API Docs:**
-
-- [Swagger API Reference](Swagger-API-Reference)
-
----
-
-Next: [Company and Product Scope](Company-and-Product-Scope) →
+<table width="100%"><tr><td width="50%"></td><td width="50%" align="right" valign="top"><sub>Next</sub><br><a href="Company-and-Product-Scope"><strong>Company and Product Scope →</strong></a></td></tr></table>

@@ -1,3 +1,48 @@
+<sub>[Home](Home) › Product Guides › [User Manual](User-Manual) › **Orion Mail**</sub>
+
+<details>
+<summary><strong>On this page</strong></summary>
+
+- [Sign in and set up your mailbox](#sign-in-and-set-up-your-mailbox)
+  - [First-time setup](#first-time-setup)
+  - [Keep these two things separate](#keep-these-two-things-separate)
+- [Find your way around Inbox](#find-your-way-around-inbox)
+  - [Open and check your mail](#open-and-check-your-mail)
+  - [Choose the right place](#choose-the-right-place)
+- [Create a disposable email](#create-a-disposable-email)
+  - [Create your address](#create-your-address)
+  - [If the button is unavailable](#if-the-button-is-unavailable)
+- [Use your disposable address](#use-your-disposable-address)
+  - [Use it on a website](#use-it-on-a-website)
+  - [Send using the same address](#send-using-the-same-address)
+- [Write and send an email](#write-and-send-an-email)
+  - [Send a new message](#send-a-new-message)
+  - [Choose Cc or Bcc](#choose-cc-or-bcc)
+- [Read, reply, and forward](#read-reply-and-forward)
+  - [Open and read a message](#open-and-read-a-message)
+  - [Choose the right response](#choose-the-right-response)
+- [Attachments and drafts](#attachments-and-drafts)
+  - [Attach a file to an email](#attach-a-file-to-an-email)
+  - [Download a file you receive](#download-a-file-you-receive)
+  - [Save work and return later](#save-work-and-return-later)
+- [Find and organise messages](#find-and-organise-messages)
+  - [Find mail by address](#find-mail-by-address)
+  - [Tidy your Inbox](#tidy-your-inbox)
+  - [Group mail with labels](#group-mail-with-labels)
+- [Settings and Messenger](#settings-and-messenger)
+  - [Change your signature and theme](#change-your-signature-and-theme)
+  - [Start a chat](#start-a-chat)
+- [Delete a disposable address](#delete-a-disposable-address)
+  - [Prepare before deleting](#prepare-before-deleting)
+  - [Remove the address](#remove-the-address)
+- [Recovery and troubleshooting](#recovery-and-troubleshooting)
+  - [Unlock your mail](#unlock-your-mail)
+  - [Recover a forgotten passphrase](#recover-a-forgotten-passphrase)
+  - [Quick checks](#quick-checks)
+  - [Ask for help](#ask-for-help)
+
+</details>
+
 Orion Mail gives you one place to read messages, send email, and manage disposable addresses. This chapter explains what to click, what to enter, and what should happen next. Control names are shown in `code style` and match the labels in the app. "Click" also means tap on a touchscreen. The screenshots below show dark mode with sample addresses and messages; use your own details when following the steps.
 
 > **What is a disposable email?**
@@ -318,6 +363,4 @@ When asked, enter your mail passphrase and click `Unlock`. Your mail passphrase 
 
 Share the error text, the action you tried, and the approximate time with your administrator. Hide private message content in screenshots. Never share passwords, mail passphrases, or recovery codes. Use `Sign out` when finished on a shared device.
 
----
-
-← Previous: [Orion Core](Orion-Core) · Next: [Orion Leaks](Orion-Leaks) →
+<table width="100%"><tr><td width="50%" align="left" valign="top"><sub>Previous</sub><br><a href="Orion-Core"><strong>← Orion Core</strong></a></td><td width="50%" align="right" valign="top"><sub>Next</sub><br><a href="Orion-Leaks"><strong>Orion Leaks →</strong></a></td></tr></table>
