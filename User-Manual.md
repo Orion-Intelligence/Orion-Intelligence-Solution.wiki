@@ -11,9 +11,13 @@ The user manual is organized in four parts:
 | [Orion Leaks](Orion-Leaks) | The whistleblowing and report-intake portal and how it is enabled. |
 | [DeepIntel](DeepIntel) | The AI Workspace, Nexus chat, the Kill Chain view with the Deep Intel assistant, and report chat and AI summaries. |
 
-For concise, task-based instructions with navigation and troubleshooting, see the [Orion Help Manual](Help-Manual).
+For concise, task-based instructions with navigation and troubleshooting, see the [Orion Help Manual](Platform-Help-Manual).
 
 - [Orion Core](Orion-Core)
 - [Orion Mail](Orion-Mail)
 - [Orion Leaks](Orion-Leaks)
 - [DeepIntel](DeepIntel)
+
+---
+
+← Previous: [Introduction To Modules](Introduction-To-Modules) · Next: [Orion Core](Orion-Core) →

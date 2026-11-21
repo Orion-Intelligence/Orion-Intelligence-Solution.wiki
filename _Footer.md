@@ -1,1 +1,1 @@
-© 2026 Genesis Technologies · Proprietary software, see the [licence](https://github.com/Orion-Intelligence/Orion-Intelligence-Solution/blob/main/LICENSE) · [Website](https://orionintelligence.org) · [Try Orion](https://try.orionintelligence.org) · [Service status](https://uptime.orionintelligence.org/status/orion-intelligence) · [Report a vulnerability](https://github.com/Orion-Intelligence/Orion-Intelligence-Solution/security/advisories/new)
+Orion Documentation 1.0.3.29 · [orion-search.readthedocs.io](https://orion-search.readthedocs.io/en/latest/)

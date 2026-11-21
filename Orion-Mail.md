@@ -317,3 +317,7 @@ When asked, enter your mail passphrase and click `Unlock`. Your mail passphrase 
 ### Ask for help
 
 Share the error text, the action you tried, and the approximate time with your administrator. Hide private message content in screenshots. Never share passwords, mail passphrases, or recovery codes. Use `Sign out` when finished on a shared device.
+
+---
+
+← Previous: [Orion Core](Orion-Core) · Next: [Orion Leaks](Orion-Leaks) →

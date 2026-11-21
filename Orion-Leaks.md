@@ -19,3 +19,7 @@ The setting is platform-wide. When it is off, no user sees the `Whistle Blowing`
 ## Scope
 
 Reports submitted through Orion Leaks are handled in the Orion Leaks portal. They are not indexed into Orion search results and do not appear in Orion Core modules, alerts, or cases unless an analyst records them there separately.
+
+---
+
+← Previous: [Orion Mail](Orion-Mail) · Next: [DeepIntel](DeepIntel) →

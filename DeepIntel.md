@@ -215,3 +215,7 @@ Covered user-visible behavior includes:
 ![Report chatbot widget](https://raw.githubusercontent.com/Orion-Intelligence/Orion-Intelligence-Solution/main/docs/screenshots/report-chatbot-20260326.png)
 
 <sub>Report-level chatbot workflow used for conversational follow-up on an opened record.</sub>
+
+---
+
+← Previous: [Orion Leaks](Orion-Leaks) · Next: [Platform Help Manual](Platform-Help-Manual) →

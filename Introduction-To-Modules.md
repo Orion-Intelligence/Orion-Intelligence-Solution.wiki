@@ -15,6 +15,8 @@ Orion Intelligence is organized as a group of connected investigation modules ra
 
 This document explains what each module is for and when to use it.
 
+**Contents**
+
 - [About This Guide](#about-this-guide)
 - [How To Read The Platform](#how-to-read-the-platform)
 - [Visibility And Licensing](#visibility-and-licensing)
@@ -209,7 +211,7 @@ Use this module when starting from:
 
 ### Marketplace
 
-Marketplace lists structured listings collected from underground marketplaces, mostly on the onion network. Each record is one listing with details such as market name, vendor, category, price, currency, and status. It differs from the General Intelligence `Marketplaces` filter, which returns crawled marketplace pages rather than individual listings. Access follows the Data Breach module license. See [Marketplace](Indexed-Investigation-Modules#marketplace).
+Marketplace lists structured listings collected from underground marketplaces, mostly on the onion network. Each record is one listing with details such as market name, vendor, category, price, currency, and status. It differs from the General Intelligence `Marketplaces` filter, which returns crawled marketplace pages rather than individual listings. Access follows the Data Breach module license. See [Marketplace](Orion-Core#marketplace).
 
 ### Compromise Monitoring
 
@@ -460,7 +462,7 @@ Social Monitoring opens the **Manage Profiles** page with Sessions, Monitoring, 
 
 **Identity Resolution** (`/dashboard/identity-resolution`) compares a reference profile with a suspected impersonator on the same or a different platform, scores impersonation risk and same-person likelihood, and lists the evidence behind both scores.
 
-These workflows complement indexed **Social** search, which searches already collected content. See [Profile Search](Graph-Investigation-Modules#profile-search-profile-intelligence) and [Social Monitoring](Graph-Investigation-Modules#social-monitoring) for setup and operating steps.
+These workflows complement indexed **Social** search, which searches already collected content. See [Profile Search](Orion-Core#profile-search-profile-intelligence) and [Social Monitoring](Orion-Core#social-monitoring) for setup and operating steps.
 
 ## Shared Report Workflows
 
@@ -573,7 +575,7 @@ Common concerns here include:
 
 ### Orion Vault
 
-Orion Vault is a personal credential store in the profile area. Passwords are encrypted in the browser with a key protected by the user's vault password, a one-time recovery key allows recovery, and showing a stored password requires the login password. Website names, URLs, and usernames are stored without encryption. See [Orion Vault](Profile-Tenant-and-Alert-Workflows#orion-vault).
+Orion Vault is a personal credential store in the profile area. Passwords are encrypted in the browser with a key protected by the user's vault password, a one-time recovery key allows recovery, and showing a stored password requires the login password. Website names, URLs, and usernames are stored without encryption. See [Orion Vault](Orion-Core#orion-vault).
 
 ### Tenant Homepage
 
@@ -594,7 +596,7 @@ Use Take Down when:
 - the team needs to search, filter, accept, or reject takedown requests
 - a manually supplied target URL needs the same abuse-contact capture and review flow
 
-The workspace lists target domain, target URL, captured abuse email, requester, status, and available action buttons. Reviewers can accept a pending request, which emails the abuse contact through the tenant's Orion Mail account, reject it with a reason, or retry a failed evidence capture. Accepting requires an activated tenant mail account. Users who are not reviewers do not see this page, even though eligible users can still create requests from report pages when their role and module license allow it. See [Take Down](Profile-Tenant-and-Alert-Workflows#take-down).
+The workspace lists target domain, target URL, captured abuse email, requester, status, and available action buttons. Reviewers can accept a pending request, which emails the abuse contact through the tenant's Orion Mail account, reject it with a reason, or retry a failed evidence capture. Accepting requires an activated tenant mail account. Users who are not reviewers do not see this page, even though eligible users can still create requests from report pages when their role and module license allow it. See [Take Down](Orion-Core#take-down).
 
 ### Manage IOCs
 
@@ -608,11 +610,11 @@ Backup & Restore provides system recovery for administrators and scoped organiza
 
 Tenant exports come from existing recovery points, so their backup date can precede the download date. Each tenant export includes **index.html**, a locally readable statistics summary, and **tenant.enc**, the encrypted import payload. The summary shows recovery/export dates, included tenants, and counts for users, database records, search records, and files. Import uses the original ZIP; it does not use the HTML report alone.
 
-See [Backup and Restore](System-Administration#backup-and-restore) for creating backups, reading export statistics, permissions, maintenance behavior, and recovery steps.
+See [Backup and Restore](Orion-Core#backup-and-restore) for creating backups, reading export statistics, permissions, maintenance behavior, and recovery steps.
 
 ### Tenant Settings
 
-Tenant Settings stores tenant-level information such as identity, contact, quota, and assigned licenses. It is the central administrative page for tenant configuration, including a verified custom domain, custom webmail on that domain, network (SMTP) configuration, Slack and Jira alert integrations, the alert schedule, and privacy and access toggles. See [Tenant Settings](Profile-Tenant-and-Alert-Workflows#tenant-settings).
+Tenant Settings stores tenant-level information such as identity, contact, quota, and assigned licenses. It is the central administrative page for tenant configuration, including a verified custom domain, custom webmail on that domain, network (SMTP) configuration, Slack and Jira alert integrations, the alert schedule, and privacy and access toggles. See [Tenant Settings](Orion-Core#tenant-settings).
 
 ### Users
 
@@ -697,3 +699,7 @@ Use:
 
 - [User Manual](User-Manual)
 - [Developer Documentation](Developer-Documentation)
+
+---
+
+← Previous: [Orion Platform](Orion-Platform) · Next: [User Manual](User-Manual) →
