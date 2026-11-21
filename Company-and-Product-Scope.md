@@ -1,19 +1,3 @@
-<sub>[Home](Home) › Platform and Company › **Company and Product Scope**</sub>
-
-<details>
-<summary><strong>On this page</strong></summary>
-
-- [Company Overview](#company-overview)
-- [Company Information](#company-information)
-- [Business Domains](#business-domains)
-- [Services Offered](#services-offered)
-- [Technology Capabilities](#technology-capabilities)
-- [Infrastructure Capabilities](#infrastructure-capabilities)
-- [Customers](#customers)
-- [Target Users](#target-users)
-
-</details>
-
 > **Documentation Scope**
 >
 > This page provides organization-level context for system documentation. It identifies the company, the product in scope, business domains, services, customers, and high-level infrastructure capabilities. Detailed Orion Intelligence architecture, runtime services, controls, and operational workflows are documented in the platform, module, user, developer, and API documentation pages.
@@ -91,4 +75,6 @@ The primary customers of Genesis Technologies are organizations seeking secure, 
 
 For Orion Intelligence, target users include analysts, investigators, cybersecurity teams, intelligence teams, tenant administrators, and operational users responsible for monitoring, search, enrichment, reporting, and investigation workflows.
 
-<table width="100%"><tr><td width="50%" align="left" valign="top"><sub>Previous</sub><br><a href="Home"><strong>← Orion Documentations</strong></a></td><td width="50%" align="right" valign="top"><sub>Next</sub><br><a href="Orion-Platform"><strong>Orion Platform →</strong></a></td></tr></table>
+---
+
+← Previous: [Orion Documentations](Home) · Next: [Orion Platform](Orion-Platform) →

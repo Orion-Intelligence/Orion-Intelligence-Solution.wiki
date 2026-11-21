@@ -1,64 +1,3 @@
-<sub>[Home](Home) › Product Guides › **Developer Documentation**</sub>
-
-<details>
-<summary><strong>On this page</strong></summary>
-
-- [About This Guide](#about-this-guide)
-- [System Overview](#system-overview)
-  - [Current Product Surface](#current-product-surface)
-- [Core Architecture](#core-architecture)
-  - [Primary Layers](#primary-layers)
-  - [Frontend](#frontend)
-  - [Backend](#backend)
-  - [Supporting Services](#supporting-services)
-- [Repository Map](#repository-map)
-- [Runtime and Environment](#runtime-and-environment)
-  - [Environment Configuration](#environment-configuration)
-  - [Build Modes](#build-modes)
-  - [run.sh Command Reference](#runsh-command-reference)
-  - [build Flags](#build-flags)
-  - [Scan Job Runtime Contract](#scan-job-runtime-contract)
-  - [Compose Variants](#compose-variants)
-- [Local Development Workflow](#local-development-workflow)
-  - [Standard Flow](#standard-flow)
-  - [Frontend Work](#frontend-work)
-  - [Backend Work](#backend-work)
-- [Testing Strategy](#testing-strategy)
-  - [Frontend End-to-End Tests](#frontend-end-to-end-tests)
-  - [Backend Tests](#backend-tests)
-  - [Fixtures and Mocks](#fixtures-and-mocks)
-- [Documentation Workflow](#documentation-workflow)
-  - [Application Docs](#application-docs)
-  - [API Docs](#api-docs)
-  - [API Documentation Checklist](#api-documentation-checklist)
-  - [Application Docs Maintenance Checklist](#application-docs-maintenance-checklist)
-  - [Feature Coverage Checklist](#feature-coverage-checklist)
-  - [Case Management Documentation Notes](#case-management-documentation-notes)
-  - [Takedown Documentation Notes](#takedown-documentation-notes)
-  - [AI Workspace Documentation Notes](#ai-workspace-documentation-notes)
-  - [CTI And Network Intel Documentation Notes](#cti-and-network-intel-documentation-notes)
-  - [Sphinx Build](#sphinx-build)
-  - [Screenshot Generation](#screenshot-generation)
-- [Search and Data Concepts](#search-and-data-concepts)
-  - [Indexed Search](#indexed-search)
-  - [Report-Centric UX](#report-centric-ux)
-  - [Tenant and Role Awareness](#tenant-and-role-awareness)
-  - [Primary and Sub-Tenant Hierarchy](#primary-and-sub-tenant-hierarchy)
-  - [Tenant Branding Resolution](#tenant-branding-resolution)
-- [Operational Notes](#operational-notes)
-  - [Health and Service Readiness](#health-and-service-readiness)
-  - [Secrets and Safety](#secrets-and-safety)
-  - [Dirty Worktrees](#dirty-worktrees)
-- [Practical Contributor Workflows](#practical-contributor-workflows)
-  - [Workflow 1: Add a New UI Capability](#workflow-1-add-a-new-ui-capability)
-  - [Workflow 2: Change an API Contract](#workflow-2-change-an-api-contract)
-  - [Workflow 3: Refresh User Manual Screenshots](#workflow-3-refresh-user-manual-screenshots)
-  - [Workflow 4: Add A New Search Module](#workflow-4-add-a-new-search-module)
-  - [Workflow 5: Add A New Scan Workflow](#workflow-5-add-a-new-scan-workflow)
-- [Related Documents](#related-documents)
-
-</details>
-
 > **Scope**
 >
 > This page is for engineers working on the Orion Intelligence codebase in this repository. It focuses on architecture, runtime services, development workflows, testing, documentation generation, and operational boundaries. It intentionally avoids exposing real secrets or environment-specific credentials.
@@ -755,4 +694,6 @@ The repository may contain concurrent changes across docs, frontend, backend, an
 - [User Manual](User-Manual)
 - [Introduction To Modules](Introduction-To-Modules)
 
-<table width="100%"><tr><td width="50%" align="left" valign="top"><sub>Previous</sub><br><a href="Platform-Help-Manual"><strong>← Platform Help Manual</strong></a></td><td width="50%" align="right" valign="top"><sub>Next</sub><br><a href="Security-Documentation"><strong>Security Documentation →</strong></a></td></tr></table>
+---
+
+← Previous: [Platform Help Manual](Platform-Help-Manual) · Next: [Security Documentation](Security-Documentation) →

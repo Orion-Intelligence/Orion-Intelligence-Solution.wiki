@@ -1,5 +1,3 @@
-<sub>[Home](Home) › Product Guides › **User Manual**</sub>
-
 > **Scope**
 >
 > This manual is written for the Orion web application as implemented in this repository. It covers the main user experience, search and investigation workflows, live lookup tools, graph views, tenant workflows, and administrative screens. Some features appear only for specific licenses, tenants, or roles.
@@ -20,4 +18,6 @@ For concise, task-based instructions with navigation and troubleshooting, see th
 - [Orion Leaks](Orion-Leaks)
 - [DeepIntel](DeepIntel)
 
-<table width="100%"><tr><td width="50%" align="left" valign="top"><sub>Previous</sub><br><a href="Introduction-To-Modules"><strong>← Introduction To Modules</strong></a></td><td width="50%" align="right" valign="top"><sub>Next</sub><br><a href="Orion-Core"><strong>Orion Core →</strong></a></td></tr></table>
+---
+
+← Previous: [Introduction To Modules](Introduction-To-Modules) · Next: [Orion Core](Orion-Core) →

@@ -1,25 +1,3 @@
-<sub>[Home](Home) › Platform and Company › **Orion Platform**</sub>
-
-<details>
-<summary><strong>On this page</strong></summary>
-
-- [Platform Preview](#platform-preview)
-- [Getting Started](#getting-started)
-- [Core Capabilities](#core-capabilities)
-- [Who It's For](#who-its-for)
-- [Orion Ecosystem](#orion-ecosystem)
-- [Technology Stack](#technology-stack)
-  - [Modules](#modules)
-- [Contribution](#contribution)
-  - [Steps to Contribute](#steps-to-contribute)
-- [License](#license)
-- [Disclaimer](#disclaimer)
-- [GitHub Repository](#github-repository)
-- [Project Information](#project-information)
-- [Documentation](#documentation)
-
-</details>
-
 ![Build](https://github.com/Orion-Intelligence/Orion-Intelligence-Solution/raw/badges/build.svg)
 ![Tests](https://github.com/Orion-Intelligence/Orion-Intelligence-Solution/raw/badges/test.svg)
 [![Security](https://github.com/Orion-Intelligence/Orion-Intelligence-Solution/raw/badges/security.svg)](https://github.com/Orion-Intelligence/Orion-Intelligence/actions/workflows/security.yml)
@@ -162,4 +140,6 @@ https://www.canva.com/design/DAF8Sa8KkDE/1H8z3RVausdHIMcE98Kvfg/edit
 
 https://orion-search.readthedocs.io/en/latest/app_docs/introduction_to_platform.html
 
-<table width="100%"><tr><td width="50%" align="left" valign="top"><sub>Previous</sub><br><a href="Company-and-Product-Scope"><strong>← Company and Product Scope</strong></a></td><td width="50%" align="right" valign="top"><sub>Next</sub><br><a href="Introduction-To-Modules"><strong>Introduction To Modules →</strong></a></td></tr></table>
+---
+
+← Previous: [Company and Product Scope](Company-and-Product-Scope) · Next: [Introduction To Modules](Introduction-To-Modules) →
