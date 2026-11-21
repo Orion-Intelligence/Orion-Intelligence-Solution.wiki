@@ -1,3 +1,4 @@
+> [!TIP]
 > **Scope**
 >
 > This task-oriented manual provides concise help for the user-visible features of Orion Intelligence. Each feature includes navigation, a quick answer, operating steps, and troubleshooting guidance.
@@ -6,7 +7,8 @@
 
 Use this manual when you need to complete a specific task or resolve a common interface problem. For complete feature descriptions and broader workflows, see the [User Manual](User-Manual). For implementation and maintenance information, see the [Developer Documentation](Developer-Documentation).
 
-**Contents**
+<details>
+<summary><strong>Contents</strong></summary>
 
 - [Login And 2FA](#login-and-2fa)
   - [Overview](#overview)
@@ -387,6 +389,8 @@ Use this manual when you need to complete a specific task or resolve a common in
   - [Quick answer](#quick-answer-61)
   - [Steps](#steps-62)
   - [Troubleshooting](#troubleshooting-62)
+
+</details>
 
 ## Login And 2FA
 
@@ -2381,4 +2385,4 @@ Disabled export usually means completed data is missing. Disabled submit usually
 
 ---
 
-← Previous: [DeepIntel](DeepIntel) · Next: [Developer Documentation](Developer-Documentation) →
+← [DeepIntel](DeepIntel) · [Developer Documentation](Developer-Documentation) →

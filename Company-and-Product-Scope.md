@@ -1,3 +1,18 @@
+<details>
+<summary><strong>Contents</strong></summary>
+
+- [Company Overview](#company-overview)
+- [Company Information](#company-information)
+- [Business Domains](#business-domains)
+- [Services Offered](#services-offered)
+- [Technology Capabilities](#technology-capabilities)
+- [Infrastructure Capabilities](#infrastructure-capabilities)
+- [Customers](#customers)
+- [Target Users](#target-users)
+
+</details>
+
+> [!TIP]
 > **Documentation Scope**
 >
 > This page provides organization-level context for system documentation. It identifies the company, the product in scope, business domains, services, customers, and high-level infrastructure capabilities. Detailed Orion Intelligence architecture, runtime services, controls, and operational workflows are documented in the platform, module, user, developer, and API documentation pages.
@@ -77,4 +92,4 @@ For Orion Intelligence, target users include analysts, investigators, cybersecur
 
 ---
 
-← Previous: [Orion Documentations](Home) · Next: [Orion Platform](Orion-Platform) →
+← [Home](Home) · [Orion Platform](Orion-Platform) →

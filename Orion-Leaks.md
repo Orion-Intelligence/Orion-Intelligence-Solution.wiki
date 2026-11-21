@@ -1,3 +1,12 @@
+<details>
+<summary><strong>Contents</strong></summary>
+
+- [Open Orion Leaks](#open-orion-leaks)
+- [Enable or Disable the Portal](#enable-or-disable-the-portal)
+- [Scope](#scope)
+
+</details>
+
 Orion Leaks is the secure whistleblowing and report-intake portal of the Orion ecosystem. It is a separate service based on the GlobaLeaks platform. Sources use it to submit reports and supporting files anonymously, outside the main investigation workspace.
 
 ## Open Orion Leaks
@@ -22,4 +31,4 @@ Reports submitted through Orion Leaks are handled in the Orion Leaks portal. The
 
 ---
 
-← Previous: [Orion Mail](Orion-Mail) · Next: [DeepIntel](DeepIntel) →
+← [Orion Mail](Orion-Mail) · [DeepIntel](DeepIntel) →

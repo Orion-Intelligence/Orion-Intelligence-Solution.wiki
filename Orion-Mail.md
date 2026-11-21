@@ -1,5 +1,49 @@
+<details>
+<summary><strong>Contents</strong></summary>
+
+- [Sign in and set up your mailbox](#sign-in-and-set-up-your-mailbox)
+  - [First-time setup](#first-time-setup)
+  - [Keep these two things separate](#keep-these-two-things-separate)
+- [Find your way around Inbox](#find-your-way-around-inbox)
+  - [Open and check your mail](#open-and-check-your-mail)
+  - [Choose the right place](#choose-the-right-place)
+- [Create a disposable email](#create-a-disposable-email)
+  - [Create your address](#create-your-address)
+  - [If the button is unavailable](#if-the-button-is-unavailable)
+- [Use your disposable address](#use-your-disposable-address)
+  - [Use it on a website](#use-it-on-a-website)
+  - [Send using the same address](#send-using-the-same-address)
+- [Write and send an email](#write-and-send-an-email)
+  - [Send a new message](#send-a-new-message)
+  - [Choose Cc or Bcc](#choose-cc-or-bcc)
+- [Read, reply, and forward](#read-reply-and-forward)
+  - [Open and read a message](#open-and-read-a-message)
+  - [Choose the right response](#choose-the-right-response)
+- [Attachments and drafts](#attachments-and-drafts)
+  - [Attach a file to an email](#attach-a-file-to-an-email)
+  - [Download a file you receive](#download-a-file-you-receive)
+  - [Save work and return later](#save-work-and-return-later)
+- [Find and organise messages](#find-and-organise-messages)
+  - [Find mail by address](#find-mail-by-address)
+  - [Tidy your Inbox](#tidy-your-inbox)
+  - [Group mail with labels](#group-mail-with-labels)
+- [Settings and Messenger](#settings-and-messenger)
+  - [Change your signature and theme](#change-your-signature-and-theme)
+  - [Start a chat](#start-a-chat)
+- [Delete a disposable address](#delete-a-disposable-address)
+  - [Prepare before deleting](#prepare-before-deleting)
+  - [Remove the address](#remove-the-address)
+- [Recovery and troubleshooting](#recovery-and-troubleshooting)
+  - [Unlock your mail](#unlock-your-mail)
+  - [Recover a forgotten passphrase](#recover-a-forgotten-passphrase)
+  - [Quick checks](#quick-checks)
+  - [Ask for help](#ask-for-help)
+
+</details>
+
 Orion Mail gives you one place to read messages, send email, and manage disposable addresses. This chapter explains what to click, what to enter, and what should happen next. Control names are shown in `code style` and match the labels in the app. "Click" also means tap on a touchscreen. The screenshots below show dark mode with sample addresses and messages; use your own details when following the steps.
 
+> [!NOTE]
 > **What is a disposable email?**
 >
 > A disposable email is an extra address connected to your main mailbox. Share it when you subscribe to a newsletter, create a shopping account, or start a separate conversation. Mail sent to it arrives in your usual `Inbox`, and you can choose it when sending email — you do not need a second account or another login.
@@ -88,6 +132,7 @@ Create a disposable address to share instead of your main one. Choose a purpose 
 
 Enter text in `Identity signature`. If the count is `5 / 5`, all five addresses are in use — review **Delete a disposable address** before deleting one to make room.
 
+> [!CAUTION]
 > **Your signature is visible to recipients**
 >
 > The `Identity signature` is shown to people you contact from the address; it is not a private note. Do not include details you want to keep private. The address stays active until you delete it — it does not expire.
@@ -113,6 +158,7 @@ A disposable address is ready to share immediately. Receive mail without changin
 
 Click `Compose`, open `From`, and select the disposable address. Complete and send the message as explained in **Write and send an email**. The `From` selector appears when you have disposable addresses available.
 
+> [!CAUTION]
 > **Check the From field every time**
 >
 > Replies, forwards, and reopened drafts may start with your main address selected. Choose the disposable address again before sending. Recipients can see the address you send from and its `Identity signature`. Keep the address while you need future receipts, sign-in messages, or password resets from the website.
@@ -139,6 +185,7 @@ Click `Compose`, open `From`, and select the disposable address. Complete and se
 
 `Cc` shows who received a copy. `Bcc` hides those extra recipients from the other recipients. For example, use `Cc` to include a colleague in an order query.
 
+> [!WARNING]
 > **There is no Undo Send**
 >
 > Orion Mail does not offer undo send. Finish your changes before sending. To finish later, wait for `Draft saved` and use `Save & close` instead (see **Attachments and drafts**).
@@ -168,6 +215,7 @@ Opening incoming mail marks it as read. For a reminder, choose `More` → `Mark 
 
 Type your response above the quoted text, review the recipients, and click `Send`. Your outgoing message appears in `Sent`. When forwarding, review the included message and attachments and remove anything the recipient does not need. For a paper copy, open `More` → `Print`.
 
+> [!CAUTION]
 > **Check the From field on replies and forwards**
 >
 > Replies and forwards may select your main address. Choose the disposable address again if you want the conversation to continue from it — for example, reply to a shop using the disposable address you gave it, to keep your main address private.
@@ -191,6 +239,7 @@ You can send up to 10 files, with a 1 MB combined size per message. Two files of
 
 Open the email and find the attachment below it. Click its download button. Check that the saved file opens before deleting the email or its disposable address.
 
+> [!CAUTION]
 > **Attachments are kept temporarily**
 >
 > Attachments are kept for the configured retention period, up to 48 hours, and may be removed sooner. Download files promptly. If a file has expired, ask the sender to send it again.
@@ -229,6 +278,7 @@ Select messages using their checkboxes, then choose a toolbar action. Multiple s
 
 Click `Create new label`, enter a name such as "Shopping", choose a colour, and click `Create`. Select messages in `Inbox`, open `Labels`, tick the label, and click `Apply`. Open the sidebar label to see its messages. Deleting a label keeps the messages. For recurring unwanted mail, choose `More` → `Block [domain]` in a message; future mail from the whole domain goes to `Spam`.
 
+> [!WARNING]
 > **Emptying a folder is permanent**
 >
 > `Empty Trash`, `Empty Spam`, and `Empty Drafts` permanently delete every message in that folder, including messages hidden by a filter. `Delete forever` permanently deletes one message.
@@ -253,6 +303,7 @@ Open your account menu and choose `Settings`. Under `Signature`, edit `Email sig
 
 Your message appears in the conversation. Use `Chats` and select a person's name to continue an existing conversation.
 
+> [!NOTE]
 > **Messenger is for Orion users**
 >
 > Both people need to have set up their encryption keys; unlock your own key when prompted. Chat messages are text only, with a maximum of 5,000 characters — use email to share an attachment. If a key-change warning appears, confirm the change with that person another trusted way before accepting it.
@@ -281,6 +332,7 @@ Open your account menu, then `Settings` → `Disposable emails`. Click `Delete` 
 | `Delete + remove PGP` | Neither the disposable address nor its key is kept. |
 | `Delete + keep PGP` | Its key is saved for possible reuse with a new address. |
 
+> [!WARNING]
 > **Deletion is permanent**
 >
 > Both buttons permanently delete the address and its related sent and received messages, including attachments, across every folder. Keeping PGP does not keep or restore the mail. `Use saved PGP` can reuse a kept key when creating another address, but the new address does not recover the deleted address or its messages.
@@ -298,6 +350,7 @@ When asked, enter your mail passphrase and click `Unlock`. Your mail passphrase 
 3. Enter a new passphrase with at least 12 characters and confirm it.
 4. Click `Recover`, then return to your mail.
 
+> [!WARNING]
 > **Keep your recovery code safe**
 >
 > If you lose both the passphrase and the recovery code, your old encrypted mail and chats cannot be opened. `Start over` creates a new key; it does not recover old encrypted messages. Your administrator cannot recover the lost code for you.
@@ -320,4 +373,4 @@ Share the error text, the action you tried, and the approximate time with your a
 
 ---
 
-← Previous: [Orion Core](Orion-Core) · Next: [Orion Leaks](Orion-Leaks) →
+← [Orion Core](Orion-Core) · [Orion Leaks](Orion-Leaks) →

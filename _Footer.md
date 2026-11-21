@@ -1,1 +1,1 @@
-Orion Documentation 1.0.3.29 · [orion-search.readthedocs.io](https://orion-search.readthedocs.io/en/latest/)
+Orion Documentation 1.0.3.29 · [Read the Docs version](https://orion-search.readthedocs.io/en/latest/) · [Report a vulnerability](https://github.com/Orion-Intelligence/Orion-Intelligence-Solution/security/advisories/new)

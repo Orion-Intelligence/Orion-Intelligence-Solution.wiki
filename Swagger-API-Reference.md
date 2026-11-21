@@ -1,3 +1,79 @@
+<details>
+<summary><strong>Contents</strong></summary>
+
+- [Relationship To api_docs](#relationship-to-api_docs)
+- [Authentication](#authentication)
+- [Endpoint Index](#endpoint-index)
+- [Crawler](#crawler)
+  - [POST /api/index/injection](#post-apiindexinjection)
+- [Entity Scans](#entity-scans)
+  - [POST /api/dynamic/user](#post-apidynamicuser)
+  - [POST /api/dynamic/cracked](#post-apidynamiccracked)
+  - [POST /api/dynamic/software](#post-apidynamicsoftware)
+  - [POST /api/urlscan/domain](#post-apiurlscandomain)
+  - [POST /api/dynamic/social](#post-apidynamicsocial)
+  - [POST /api/dynamic/wanted](#post-apidynamicwanted)
+  - [POST /api/dynamic/national-identity](#post-apidynamicnational-identity)
+  - [POST /api/ioc/extract](#post-apiiocextract)
+  - [POST /api/apk/scan](#post-apiapkscan)
+  - [POST /api/crypto/scan](#post-apicryptoscan)
+- [Network Intelligence](#network-intelligence)
+  - [POST /api/netintel/resolve_ip](#post-apinetintelresolve_ip)
+  - [POST /api/netintel/ipscanner](#post-apinetintelipscanner)
+  - [POST /api/netintel/url_vulnerability_scan](#post-apinetintelurl_vulnerability_scan)
+  - [POST /api/netintel/iot_detect](#post-apinetinteliot_detect)
+  - [POST /api/netintel/camera_detect_ranges](#post-apinetintelcamera_detect_ranges)
+- [Profile](#profile)
+  - [POST /api/profile/event-management/siem/search](#post-apiprofileevent-managementsiemsearch)
+- [Reports](#reports)
+  - [GET /api/search/defacement/{doc_id}](#get-apisearchdefacementdoc_id)
+  - [GET /api/search/breach/{doc_id}](#get-apisearchbreachdoc_id)
+  - [GET /api/search/news/{doc_id}](#get-apisearchnewsdoc_id)
+  - [GET /api/search/exploit/{doc_id}](#get-apisearchexploitdoc_id)
+  - [GET /api/search/apt/{doc_id}](#get-apisearchaptdoc_id)
+  - [GET /api/search/malware/{doc_id}](#get-apisearchmalwaredoc_id)
+  - [GET /api/search/strategic/{doc_id}](#get-apisearchstrategicdoc_id)
+  - [GET /api/search/chat/{doc_id}](#get-apisearchchatdoc_id)
+  - [GET /api/search/social/{doc_id}](#get-apisearchsocialdoc_id)
+  - [GET /api/search/breach/screenshot/{filename}](#get-apisearchbreachscreenshotfilename)
+- [Search](#search)
+  - [POST /api/search/strategic](#post-apisearchstrategic)
+  - [POST /api/search/breach](#post-apisearchbreach)
+  - [POST /api/search/social](#post-apisearchsocial)
+  - [POST /api/search/exploit](#post-apisearchexploit)
+  - [POST /api/search/apt-intel](#post-apisearchapt-intel)
+  - [POST /api/search/defacement](#post-apisearchdefacement)
+  - [POST /api/search/stealer/ioc](#post-apisearchstealerioc)
+  - [POST /api/search/consolidated](#post-apisearchconsolidated)
+- [Social Search](#social-search)
+  - [POST /api/social/recon](#post-apisocialrecon)
+  - [POST /api/social/profile](#post-apisocialprofile)
+  - [POST /api/social/online/images](#post-apisocialonlineimages)
+  - [POST /api/social/recon/image](#post-apisocialreconimage)
+  - [POST /api/social/followers](#post-apisocialfollowers)
+  - [POST /api/social/following](#post-apisocialfollowing)
+  - [POST /api/social/posts](#post-apisocialposts)
+  - [POST /api/social/metadata](#post-apisocialmetadata)
+- [Stix](#stix)
+  - [GET /api/search/breach/stix/{doc_id}](#get-apisearchbreachstixdoc_id)
+  - [GET /api/search/strategic/stix/{doc_id}](#get-apisearchstrategicstixdoc_id)
+  - [GET /api/search/defacement/stix/{doc_id}](#get-apisearchdefacementstixdoc_id)
+  - [GET /api/search/exploit/stix/{doc_id}](#get-apisearchexploitstixdoc_id)
+  - [GET /api/search/social/stix/{doc_id}](#get-apisearchsocialstixdoc_id)
+  - [GET /api/search/chat/stix/{doc_id}](#get-apisearchchatstixdoc_id)
+  - [GET /api/search/news/stix/{doc_id}](#get-apisearchnewsstixdoc_id)
+- [Support Method](#support-method)
+  - [POST /api/urlscan/subdomains](#post-apiurlscansubdomains)
+  - [POST /api/urlscan/dns](#post-apiurlscandns)
+  - [POST /api/urlscan/wayback](#post-apiurlscanwayback)
+  - [POST /api/cross/search](#post-apicrosssearch)
+- [System Info](#system-info)
+  - [GET /api/directory](#get-apidirectory)
+  - [GET /api/insight](#get-apiinsight)
+  - [GET /api/insight/country](#get-apiinsightcountry)
+
+</details>
+
 This page documents the primary API operations maintained for integrators. It is based on the running FastAPI schema plus selected documented integration routes.
 
 - Source: `/openapi.json` and maintained API docs
@@ -254,6 +330,10 @@ Request content type: `application/json` `search_dynamic_param_model`.
 
 Response content type: `application/json`.
 
+
+<details>
+<summary>Show JSON example (34 lines)</summary>
+
 ```json
 {
   "result": [
@@ -290,6 +370,9 @@ Response content type: `application/json`.
   ]
 }
 ```
+
+</details>
+
 ### `POST /api/dynamic/cracked`
 
 - **Summary:** Dynamic cracked credential search
@@ -530,6 +613,10 @@ Request content type: `application/json` `search_dynamic_social_model`.
 
 Response content type: `application/json`.
 
+
+<details>
+<summary>Show JSON example (52 lines)</summary>
+
 ```json
 {
   "result": [
@@ -584,6 +671,9 @@ Response content type: `application/json`.
   ]
 }
 ```
+
+</details>
+
 ### `POST /api/dynamic/wanted`
 
 - **Summary:** Searches wanted people around the Globe
@@ -632,6 +722,10 @@ Request content type: `application/json` `search_dynamic_social_model`.
 
 Response content type: `application/json`.
 
+
+<details>
+<summary>Show JSON example (32 lines)</summary>
+
 ```json
 {
   "result": {
@@ -666,6 +760,9 @@ Response content type: `application/json`.
   }
 }
 ```
+
+</details>
+
 ### `POST /api/dynamic/national-identity`
 
 - **Summary:** Dynamic national identity search
@@ -827,6 +924,10 @@ Request content type: `multipart/form-data` `Body_dynamicApkScan`.
 
 Response content type: `application/json`.
 
+
+<details>
+<summary>Show JSON example (49 lines)</summary>
+
 ```json
 {
   "result": {
@@ -878,6 +979,9 @@ Response content type: `application/json`.
   }
 }
 ```
+
+</details>
+
 ### `POST /api/crypto/scan`
 
 - **Summary:** Scan cryptocurrency wallet address or transaction hash
@@ -928,6 +1032,10 @@ Request content type: `application/json` `search_dynamic_crypto_model`.
 
 Response content type: `application/json`.
 
+
+<details>
+<summary>Show JSON example (36 lines)</summary>
+
 ```json
 {
   "result": {
@@ -966,6 +1074,9 @@ Response content type: `application/json`.
   }
 }
 ```
+
+</details>
+
 
 ## Network Intelligence
 
@@ -1015,6 +1126,10 @@ Request content type: `application/json` `ResolveIPRequest`.
 
 Response content type: `application/json`.
 
+
+<details>
+<summary>Show JSON example (46 lines)</summary>
+
 ```json
 {
   "result": {
@@ -1063,6 +1178,9 @@ Response content type: `application/json`.
   }
 }
 ```
+
+</details>
+
 ### `POST /api/netintel/ipscanner`
 
 - **Summary:** Scan an IP address for network intelligence
@@ -1114,6 +1232,10 @@ Request content type: `application/json` `NetIntelDeepScanRequest`.
 **Response Sample `200`**
 
 Response content type: `application/json`.
+
+
+<details>
+<summary>Show JSON example (64 lines)</summary>
 
 ```json
 {
@@ -1181,6 +1303,9 @@ Response content type: `application/json`.
   }
 }
 ```
+
+</details>
+
 ### `POST /api/netintel/url_vulnerability_scan`
 
 - **Summary:** Scan a domain URL for web vulnerabilities
@@ -1459,6 +1584,10 @@ Request body: none.
 
 Response content type: `application/json`.
 
+
+<details>
+<summary>Show JSON example (34 lines)</summary>
+
 ```json
 {
   "Result": [
@@ -1495,6 +1624,9 @@ Response content type: `application/json`.
   "Page_Count": 1.2
 }
 ```
+
+</details>
+
 ### `GET /api/search/breach/{doc_id}`
 
 - **Summary:** Get breach monitoring report
@@ -1525,6 +1657,10 @@ Request body: none.
 **Response Sample `200`**
 
 Response content type: `application/json`.
+
+
+<details>
+<summary>Show JSON example (38 lines)</summary>
 
 ```json
 {
@@ -1566,6 +1702,9 @@ Response content type: `application/json`.
   ]
 }
 ```
+
+</details>
+
 ### `GET /api/search/news/{doc_id}`
 
 - **Summary:** Get breach-related news report
@@ -1596,6 +1735,10 @@ Request body: none.
 **Response Sample `200`**
 
 Response content type: `application/json`.
+
+
+<details>
+<summary>Show JSON example (33 lines)</summary>
 
 ```json
 {
@@ -1632,6 +1775,9 @@ Response content type: `application/json`.
   "m_creation_date": "2025-10-10T08:21:46.186711+00:00"
 }
 ```
+
+</details>
+
 ### `GET /api/search/exploit/{doc_id}`
 
 - **Summary:** Get exploit intelligence report
@@ -1662,6 +1808,10 @@ Request body: none.
 **Response Sample `200`**
 
 Response content type: `application/json`.
+
+
+<details>
+<summary>Show JSON example (34 lines)</summary>
 
 ```json
 {
@@ -1699,6 +1849,9 @@ Response content type: `application/json`.
   "m_creation_date": "2025-10-28T18:09:14.516589+00:00"
 }
 ```
+
+</details>
+
 ### `GET /api/search/apt/{doc_id}`
 
 - **Summary:** Get APT intelligence report
@@ -1812,6 +1965,10 @@ Request body: none.
 
 Response content type: `application/json`.
 
+
+<details>
+<summary>Show TEXT example (33 lines)</summary>
+
 ```text
 {
   "m_base_url": "http://cards3wmb7atxhczo33trz5lhzcmfjftreyap2povmftd7g22u4holyd.onion",
@@ -1847,6 +2004,9 @@ Response content type: `application/json`.
   "m_creation_date": "2025-12-02T13:13:55.970231+00:00"
 }
 ```
+
+</details>
+
 ### `GET /api/search/chat/{doc_id}`
 
 - **Summary:** Get chat intelligence report
@@ -1877,6 +2037,10 @@ Request body: none.
 **Response Sample `200`**
 
 Response content type: `application/json`.
+
+
+<details>
+<summary>Show JSON example (57 lines)</summary>
 
 ```json
 {
@@ -1937,6 +2101,9 @@ Response content type: `application/json`.
   ]
 }
 ```
+
+</details>
+
 ### `GET /api/search/social/{doc_id}`
 
 - **Summary:** Get social media intelligence report
@@ -2023,6 +2190,10 @@ No path or query parameters.
 
 **Request Sample**
 
+
+<details>
+<summary>Show BASH example (26 lines)</summary>
+
 ```bash
 curl -X POST "$BASE_URL/api/search/strategic" \
   -H "Authorization: Bearer $TOKEN" \
@@ -2051,6 +2222,9 @@ curl -X POST "$BASE_URL/api/search/strategic" \
   "user": ""
 }'
 ```
+
+</details>
+
 
 Request content type: `application/json` `search_consolidated_param_model`.
 
@@ -2105,6 +2279,10 @@ Request content type: `application/json` `search_consolidated_param_model`.
 **Response Sample `200`**
 
 Response content type: `application/json`.
+
+
+<details>
+<summary>Show JSON example (82 lines)</summary>
 
 ```json
 {
@@ -2190,6 +2368,9 @@ Response content type: `application/json`.
   "Page_Count": 1
 }
 ```
+
+</details>
+
 ### `POST /api/search/breach`
 
 - **Summary:** Search breach reports
@@ -2206,6 +2387,10 @@ Search breach / leak intelligence reports aggregated from ransomware blogs, exto
 No path or query parameters.
 
 **Request Sample**
+
+
+<details>
+<summary>Show BASH example (26 lines)</summary>
 
 ```bash
 curl -X POST "$BASE_URL/api/search/breach" \
@@ -2235,6 +2420,9 @@ curl -X POST "$BASE_URL/api/search/breach" \
   "user": ""
 }'
 ```
+
+</details>
+
 
 Request content type: `application/json` `search_consolidated_param_model`.
 
@@ -2289,6 +2477,10 @@ Request content type: `application/json` `search_consolidated_param_model`.
 **Response Sample `200`**
 
 Response content type: `application/json`.
+
+
+<details>
+<summary>Show JSON example (61 lines)</summary>
 
 ```json
 {
@@ -2353,6 +2545,9 @@ Response content type: `application/json`.
   "Page_Count": 1
 }
 ```
+
+</details>
+
 ### `POST /api/search/social`
 
 - **Summary:** Search social reports
@@ -2369,6 +2564,10 @@ Search social media and chat intelligence reports using free-text query, platfor
 No path or query parameters.
 
 **Request Sample**
+
+
+<details>
+<summary>Show BASH example (26 lines)</summary>
 
 ```bash
 curl -X POST "$BASE_URL/api/search/social" \
@@ -2399,6 +2598,9 @@ curl -X POST "$BASE_URL/api/search/social" \
 }'
 ```
 
+</details>
+
+
 Request content type: `application/json` `search_consolidated_param_model`.
 
 ```json
@@ -2452,6 +2654,10 @@ Request content type: `application/json` `search_consolidated_param_model`.
 **Response Sample `200`**
 
 Response content type: `application/json`.
+
+
+<details>
+<summary>Show JSON example (82 lines)</summary>
 
 ```json
 {
@@ -2537,6 +2743,9 @@ Response content type: `application/json`.
   "Page_Count": 1
 }
 ```
+
+</details>
+
 ### `POST /api/search/exploit`
 
 - **Summary:** Search exploit reports
@@ -2553,6 +2762,10 @@ Search exploit and vulnerability intelligence reports using free-text query, CVE
 No path or query parameters.
 
 **Request Sample**
+
+
+<details>
+<summary>Show BASH example (26 lines)</summary>
 
 ```bash
 curl -X POST "$BASE_URL/api/search/exploit" \
@@ -2583,6 +2796,9 @@ curl -X POST "$BASE_URL/api/search/exploit" \
 }'
 ```
 
+</details>
+
+
 Request content type: `application/json` `search_consolidated_param_model`.
 
 ```json
@@ -2636,6 +2852,10 @@ Request content type: `application/json` `search_consolidated_param_model`.
 **Response Sample `200`**
 
 Response content type: `application/json`.
+
+
+<details>
+<summary>Show JSON example (82 lines)</summary>
 
 ```json
 {
@@ -2721,6 +2941,9 @@ Response content type: `application/json`.
   "Page_Count": 1
 }
 ```
+
+</details>
+
 ### `POST /api/search/apt-intel`
 
 - **Summary:** Search APT Intel reports
@@ -2798,6 +3021,10 @@ No path or query parameters.
 
 **Request Sample**
 
+
+<details>
+<summary>Show BASH example (26 lines)</summary>
+
 ```bash
 curl -X POST "$BASE_URL/api/search/defacement" \
   -H "Authorization: Bearer $TOKEN" \
@@ -2826,6 +3053,9 @@ curl -X POST "$BASE_URL/api/search/defacement" \
   "user": ""
 }'
 ```
+
+</details>
+
 
 Request content type: `application/json` `search_consolidated_param_model`.
 
@@ -2880,6 +3110,10 @@ Request content type: `application/json` `search_consolidated_param_model`.
 **Response Sample `200`**
 
 Response content type: `application/json`.
+
+
+<details>
+<summary>Show JSON example (82 lines)</summary>
 
 ```json
 {
@@ -2965,6 +3199,9 @@ Response content type: `application/json`.
   "Page_Count": 1
 }
 ```
+
+</details>
+
 ### `POST /api/search/stealer/ioc`
 
 - **Summary:** Search stealer log reports
@@ -2981,6 +3218,10 @@ Search stealer log credentials and log files using filters such as free-text que
 No path or query parameters.
 
 **Request Sample**
+
+
+<details>
+<summary>Show BASH example (26 lines)</summary>
 
 ```bash
 curl -X POST "$BASE_URL/api/search/stealer/ioc" \
@@ -3010,6 +3251,9 @@ curl -X POST "$BASE_URL/api/search/stealer/ioc" \
   "user": ""
 }'
 ```
+
+</details>
+
 
 Request content type: `application/json` `search_credential_param_model`.
 
@@ -3059,6 +3303,10 @@ Request content type: `application/json` `search_credential_param_model`.
 
 Response content type: `application/json`.
 
+
+<details>
+<summary>Show JSON example (41 lines)</summary>
+
 ```json
 {
   "Result": [
@@ -3102,6 +3350,9 @@ Response content type: `application/json`.
   "Page_Count": 0.2
 }
 ```
+
+</details>
+
 ### `POST /api/search/consolidated`
 
 - **Summary:** Search consolidated reports (grouped)
@@ -3118,6 +3369,10 @@ Search across all report types (breach/leak, exploit, generic/strategic, chat, s
 No path or query parameters.
 
 **Request Sample**
+
+
+<details>
+<summary>Show BASH example (26 lines)</summary>
 
 ```bash
 curl -X POST "$BASE_URL/api/search/consolidated" \
@@ -3147,6 +3402,9 @@ curl -X POST "$BASE_URL/api/search/consolidated" \
   "user": ""
 }'
 ```
+
+</details>
+
 
 Request content type: `application/json` `search_consolidated_param_model`.
 
@@ -3201,6 +3459,10 @@ Request content type: `application/json` `search_consolidated_param_model`.
 **Response Sample `200`**
 
 Response content type: `application/json`.
+
+
+<details>
+<summary>Show JSON example (66 lines)</summary>
 
 ```json
 {
@@ -3270,6 +3532,9 @@ Response content type: `application/json`.
   }
 }
 ```
+
+</details>
+
 
 ## Social Search
 
@@ -3819,6 +4084,10 @@ Request body: none.
 
 Response content type: `application/json`.
 
+
+<details>
+<summary>Show JSON example (131 lines)</summary>
+
 ```json
 {
   "type": "bundle",
@@ -3952,6 +4221,9 @@ Response content type: `application/json`.
   ]
 }
 ```
+
+</details>
+
 ### `GET /api/search/strategic/stix/{doc_id}`
 
 - **Summary:** Get strategic media intelligence report in stix format
@@ -3983,6 +4255,10 @@ Request body: none.
 
 Response content type: `application/json`.
 
+
+<details>
+<summary>Show JSON example (131 lines)</summary>
+
 ```json
 {
   "type": "bundle",
@@ -4116,6 +4392,9 @@ Response content type: `application/json`.
   ]
 }
 ```
+
+</details>
+
 ### `GET /api/search/defacement/stix/{doc_id}`
 
 - **Summary:** Get defacement media intelligence report in stix format
@@ -4146,6 +4425,10 @@ Request body: none.
 
 Response content type: `application/json`.
 
+
+<details>
+<summary>Show JSON example (131 lines)</summary>
+
 ```json
 {
   "type": "bundle",
@@ -4279,6 +4562,9 @@ Response content type: `application/json`.
   ]
 }
 ```
+
+</details>
+
 ### `GET /api/search/exploit/stix/{doc_id}`
 
 - **Summary:** Get exploit media intelligence report in stix format
@@ -4310,6 +4596,10 @@ Request body: none.
 
 Response content type: `application/json`.
 
+
+<details>
+<summary>Show JSON example (131 lines)</summary>
+
 ```json
 {
   "type": "bundle",
@@ -4443,6 +4733,9 @@ Response content type: `application/json`.
   ]
 }
 ```
+
+</details>
+
 ### `GET /api/search/social/stix/{doc_id}`
 
 - **Summary:** Get social media intelligence report in stix format
@@ -4474,6 +4767,10 @@ Request body: none.
 
 Response content type: `application/json`.
 
+
+<details>
+<summary>Show JSON example (131 lines)</summary>
+
 ```json
 {
   "type": "bundle",
@@ -4607,6 +4904,9 @@ Response content type: `application/json`.
   ]
 }
 ```
+
+</details>
+
 ### `GET /api/search/chat/stix/{doc_id}`
 
 - **Summary:** Get chat intelligence report in stix format
@@ -4638,6 +4938,10 @@ Request body: none.
 
 Response content type: `application/json`.
 
+
+<details>
+<summary>Show JSON example (131 lines)</summary>
+
 ```json
 {
   "type": "bundle",
@@ -4771,6 +5075,9 @@ Response content type: `application/json`.
   ]
 }
 ```
+
+</details>
+
 ### `GET /api/search/news/stix/{doc_id}`
 
 - **Summary:** Get news media intelligence report in stix format
@@ -4802,6 +5109,10 @@ Request body: none.
 
 Response content type: `application/json`.
 
+
+<details>
+<summary>Show JSON example (131 lines)</summary>
+
 ```json
 {
   "type": "bundle",
@@ -4935,6 +5246,9 @@ Response content type: `application/json`.
   ]
 }
 ```
+
+</details>
+
 
 ## Support Method
 
@@ -5262,6 +5576,10 @@ Request body: none.
 
 Response content type: `application/json`.
 
+
+<details>
+<summary>Show JSON example (306 lines)</summary>
+
 ```json
 {
   "insights": {
@@ -5570,6 +5888,9 @@ Response content type: `application/json`.
   ]
 }
 ```
+
+</details>
+
 ### `GET /api/insight/country`
 
 - **Summary:** Get paginated country insights
@@ -5608,4 +5929,4 @@ Response content type: `application/json`.
 
 ---
 
-← Previous: [Organizational Security Policies](Organizational-Security-Policies)
+← [Organizational Security Policies](Organizational-Security-Policies)

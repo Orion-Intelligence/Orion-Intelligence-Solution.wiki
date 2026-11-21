@@ -1,3 +1,16 @@
+<details>
+<summary><strong>Contents</strong></summary>
+
+- [AI Workspace](#ai-workspace)
+  - [Nexus Conversation Controls](#nexus-conversation-controls)
+  - [Message Actions](#message-actions)
+  - [History, Streaming, And Recovery](#history-streaming-and-recovery)
+  - [Kill Chain](#kill-chain)
+- [AI Chat and Summary](#ai-chat-and-summary)
+- [Chatbot and Report Conversation Flow](#chatbot-and-report-conversation-flow)
+
+</details>
+
 DeepIntel covers the AI features of Orion: the AI Workspace with Nexus chat and the Kill Chain view, report chat and AI summaries, and the conversation behaviors that apply to both. AI features are available only when the deployment enables the AI endpoint and the account's role and licenses allow it.
 
 ## AI Workspace
@@ -14,6 +27,7 @@ The workspace can support:
 
 The workspace has two top-level views, chosen from the view switch in the top bar: `Chat view` and `Kill Chain view`. The current view is kept in the URL as a `?view=` query parameter (`chat`, `directory`, `split`, or `killchain`), so a view can be linked to or reloaded directly. While `Chat view` is active, a secondary layout switch offers `Chat view`, `Directory view`, and `Split view`.
 
+> [!NOTE]
 > **Who can use the AI Workspace**
 >
 > Access to the AI workspace and its AI calls depends on role, license, and a per-tenant setting. The AI routes accept the administrator, crawler, member, and analyst roles. Nexus chat and the Kill Chain engine additionally require the AI endpoint to be enabled for the tenant and a scanning license. The `Kill Chain view` is not gated separately inside the workspace, but running a chain or using Deep Intel goes through the same Nexus endpoints, so the same license and endpoint requirements apply.
@@ -54,6 +68,7 @@ The **Kill Chain** view is an interactive graph for planning and running a penet
 
 The graph is drawn around the six kill-chain phases, shown as node colours and labels: `Reconnaissance`, `Scanning & Enumeration`, `Access & Vuln ID`, `Exploitation`, `Actions on Objectives`, and `Reporting`.
 
+> [!WARNING]
 > **Authorized testing only**
 >
 > Pressing `Run chain` executes real reconnaissance, scanning, and exploitation tooling against the host you enter as the target. Only set a target that you are explicitly authorized to test. Steps that resolve to a host outside the target scope are stopped and marked `blocked — out of scope`.
@@ -218,4 +233,4 @@ Covered user-visible behavior includes:
 
 ---
 
-← Previous: [Orion Leaks](Orion-Leaks) · Next: [Platform Help Manual](Platform-Help-Manual) →
+← [Orion Leaks](Orion-Leaks) · [Platform Help Manual](Platform-Help-Manual) →

@@ -1,3 +1,4 @@
+> [!TIP]
 > **Scope**
 >
 > This page is for engineers working on the Orion Intelligence codebase in this repository. It focuses on architecture, runtime services, development workflows, testing, documentation generation, and operational boundaries. It intentionally avoids exposing real secrets or environment-specific credentials.
@@ -14,7 +15,8 @@ Orion Intelligence is a containerized investigation platform with a web client, 
 
 This document is organized around those tasks.
 
-**Contents**
+<details>
+<summary><strong>Contents</strong></summary>
 
 - [About This Guide](#about-this-guide)
 - [System Overview](#system-overview)
@@ -69,6 +71,8 @@ This document is organized around those tasks.
   - [Workflow 4: Add A New Search Module](#workflow-4-add-a-new-search-module)
   - [Workflow 5: Add A New Scan Workflow](#workflow-5-add-a-new-scan-workflow)
 - [Related Documents](#related-documents)
+
+</details>
 
 ## System Overview
 
@@ -181,8 +185,7 @@ The project uses a root `.env` file for service and application settings. This f
 - domain and deployment settings
 - testing mode state
 
-> **Warning**
->
+> [!WARNING]
 > Do not place real credentials in documentation, examples, screenshots, or committed sample files. If sensitive values were ever committed historically, rotate them and remove them from version history.
 
 ### Build Modes
@@ -696,4 +699,4 @@ The repository may contain concurrent changes across docs, frontend, backend, an
 
 ---
 
-← Previous: [Platform Help Manual](Platform-Help-Manual) · Next: [Security Documentation](Security-Documentation) →
+← [Platform Help Manual](Platform-Help-Manual) · [Security Documentation](Security-Documentation) →

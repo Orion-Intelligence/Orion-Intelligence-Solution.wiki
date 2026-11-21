@@ -1,3 +1,4 @@
+> [!TIP]
 > **Scope**
 >
 > This manual is written for the Orion web application as implemented in this repository. It covers the main user experience, search and investigation workflows, live lookup tools, graph views, tenant workflows, and administrative screens. Some features appear only for specific licenses, tenants, or roles.
@@ -20,4 +21,4 @@ For concise, task-based instructions with navigation and troubleshooting, see th
 
 ---
 
-← Previous: [Introduction To Modules](Introduction-To-Modules) · Next: [Orion Core](Orion-Core) →
+← [Introduction To Modules](Introduction-To-Modules) · [Orion Core](Orion-Core) →

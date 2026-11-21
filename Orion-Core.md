@@ -14,7 +14,8 @@ This part of the manual is organized around those tasks. Orion Mail, Orion Leaks
 
 For concise, task-based instructions with navigation and troubleshooting, see the [Orion Help Manual](Platform-Help-Manual).
 
-**Contents**
+<details>
+<summary><strong>Contents</strong></summary>
 
 - [About This Guide](#about-this-guide)
 - [Access and Entry Points](#access-and-entry-points)
@@ -147,6 +148,8 @@ For concise, task-based instructions with navigation and troubleshooting, see th
   - [Workflow 9: Case Handoff](#workflow-9-case-handoff)
 - [Notes and Limitations](#notes-and-limitations)
 
+</details>
+
 ## Access and Entry Points
 
 ### Signup
@@ -175,6 +178,7 @@ Unsuccessful login attempts are tracked against the entered email or username. T
 
 <sub>Login screen used for standard account access.</sub>
 
+> [!NOTE]
 > **Role-aware experience**
 >
 > The sidebar, available modules, and some actions are controlled by role, tenant state, and license assignment. Two users in the same deployment may not see the same menu.
@@ -210,6 +214,7 @@ Use account recovery when you have the global recovery key generated from Accoun
 
 The page validates email and recovery-key formats before submission. For correctly formatted input, Orion returns the same success screen even when the email or recovery key is incorrect. A reset email is sent only when both values match.
 
+> [!IMPORTANT]
 > **Recovery key and 2FA setup key**
 >
 > The global recovery key is different from the authenticator setup secret shown while configuring 2FA. Use the global recovery key on the Account Recovery tab. Keep both values private and store them outside the Orion browser session.
@@ -838,6 +843,7 @@ The results area is designed for:
 - pagination
 - ranked result handling
 
+> [!NOTE]
 > **Common use case**
 >
 > Use Stealer Logs when you already have a domain, email, or IP and need to confirm whether it appears in infostealer-derived material.
@@ -1949,6 +1955,7 @@ With the `Persona` account, also complete the **Persona Details**:
 
 Select `Save`. Orion creates the persona first and then the monitor with that persona assigned. If a required field is missing, the drawer shows the first problem, for example `Age group is required`, `Label is required`, `Platform and Profile URL are required`, `Select a platform and available session`, or `At least one keyword is required for keywords monitoring`.
 
+> [!NOTE]
 > **One account per persona**
 >
 > A persona can be assigned to only one monitor. Saving a second monitor with the same persona is rejected with "This persona is already assigned to another profile". Removing a persona clears its assignment; it does not create a replacement persona.
@@ -2038,6 +2045,7 @@ The **Structured Evidence Matrix** lists every signal used in the assessment. Ea
 
 Signals include platform scope (same or cross-platform), handle similarity and digit padding, display name, bio similarity and cross-references between the bios, external links, profile picture similarity, verification status, follower and following asymmetry, post history, privacy settings, and parody disclaimers. Signals whose data could not be collected for either profile are skipped.
 
+> [!NOTE]
 > **Interpreting the result**
 >
 > Scores are probabilistic indicators derived from public profile metadata. They do not constitute legal identity verification. Review the evidence and both profiles before acting, for example before submitting a takedown. When profile pictures cannot be fetched, or fields are missing, the assessment uses fewer signals.
@@ -2243,6 +2251,7 @@ When 2FA is configured, the authenticator secret is encrypted with tenant-scoped
 
 You can permanently delete your own account from `Profile > Account`. The `Delete Account` card appears at the bottom of the page.
 
+> [!WARNING]
 > **Deletion is permanent**
 >
 > Deleting your account cannot be undone. Your login, Orion Mail mailbox, stored mail, and encryption keys are removed. Export or forward anything you need to keep first.
@@ -2304,6 +2313,7 @@ When you open the page, Orion checks the state of your vault and shows one of th
 | Vault exists and is locked | `Orion Vault is Locked` with the `Unlock Protected Data` dialog. |
 | Vault is unlocked | The credentials table, the `Lock Vault` and `+ Add Credential` buttons, and the `Vault Security Settings` card. |
 
+> [!NOTE]
 > **Two different passwords**
 >
 > The vault password unlocks Orion Vault and is never sent to the server. Some dialogs call it the security passphrase. The `Set Up Data Protection`, `Unlock Protected Data`, and `Data Recovery` dialogs use the label `Security Passphrase`. The `Change Vault Password`, `Regenerate Recovery Key`, and `Delete Orion Vault` dialogs use `Vault Password`. Both labels mean the same password.
@@ -2344,6 +2354,7 @@ The recovery key has 24 characters in six groups of four, separated by hyphens. 
 
 If the browser blocks clipboard access, the dialog shows `Unable to copy. Please copy it manually.` Copy the key from the dialog by hand before you continue.
 
+> [!WARNING]
 > **The recovery key is shown only once**
 >
 > Orion does not store the recovery key in a form it can show you again. If you close the dialog, reload the page, or leave before saving the key, it cannot be shown again. If that happens, unlock the vault and use `Regenerate Recovery Key` to create a new one.
@@ -2475,6 +2486,7 @@ If recovery succeeds, the new vault password replaces the old one, the vault unl
 
 If the recovery key is not accepted, the dialog shows `Invalid Recovery Key`. Select `Cancel` to return to the `Unlock Protected Data` dialog.
 
+> [!WARNING]
 > **Losing both the password and the recovery key**
 >
 > Orion never receives your vault password or your recovery key. It cannot reset them for you. If you lose both, the stored passwords cannot be decrypted.
@@ -2498,6 +2510,7 @@ The Orion browser extension can use your Orion Vault on other websites. When it 
 
 Website autofill is **off by default**.
 
+> [!NOTE]
 > **Prerequisites**
 >
 > The Orion icon and all website autofill appear only when every one of these is true:
@@ -2721,6 +2734,7 @@ Each request is assigned to an owning tenant when it is created:
 
 Primary-tenant maintainers see and decide the requests owned by their primary tenant, which includes requests from its sub-tenants. Root administrators see requests from every tenant. They can only accept, reject, or retry requests owned by the root tenant. For requests owned by a primary tenant they see the row and the `View` action only.
 
+> [!NOTE]
 > **Access and scope**
 >
 > Reviewers act only on requests owned by their own tenant. A root administrator can see a request raised by a sub-tenant but cannot approve it; the sub-tenant's primary maintainer approves it. See [Primary Tenants and Sub-Tenants](Orion-Core#primary-tenants-and-sub-tenants).
@@ -2917,6 +2931,7 @@ When the mail account is not activated:
 
 If Orion cannot check the mail account status, it treats the account as not activated. While the account is not activated, Orion checks the status again whenever you return to the browser tab, so the warning clears after activation without a page reload.
 
+> [!NOTE]
 > **Activate before reviewing**
 >
 > Rejecting and retrying requests still work while the mail account is not activated. Only accepting, which sends the abuse email, is blocked.
@@ -3290,6 +3305,7 @@ Tenant Settings holds your tenant's identity, contact details, custom domain, we
 
 Each section has its own `Save changes` button. A button stays disabled until you change something in that section, and saving one section does not save the others.
 
+> [!NOTE]
 > **Who sees which sections**
 >
 > The header, `Profile`, and `Alert Integrations` are shown to every user who can open the page. All other sections are shown only to tenant users (not platform administrators) whose tenant does not hold the `free` license. `Custom Domain` is shown only on a primary tenant. Saving tenant details requires the maintainer license, and the root/default tenant cannot be changed from this page.
@@ -3681,6 +3697,7 @@ The tenant image shown on the tenant overview is separate from these brand asset
 
 Audit Logs provide a searchable activity trail across user and tenant actions.
 
+> [!NOTE]
 > **Audit data shown**
 >
 > The audit log list typically shows a timestamp, actor, tenant, and event description for each recorded entry.
@@ -3776,6 +3793,7 @@ The address takes effect as soon as it is assigned. You do not need to select `S
 
 Selecting `Assign Tor address` again creates a brand-new address and retires the old one. The previous `.onion` URL stops working, so share the new URL with your users.
 
+> [!WARNING]
 > **Replacing an address breaks old links**
 >
 > Each assignment generates a new random onion address. Bookmarks and shared links that use the previous address stop working.
@@ -4657,18 +4675,21 @@ The tested chatbot and report conversation behaviors are listed in [DeepIntel](D
 
 ## Notes and Limitations
 
+> [!IMPORTANT]
 > **Feature availability**
 >
 > If a module described in this manual is not visible in your sidebar, the most common reasons are role restrictions, license restrictions, or deployment-level configuration toggles.
 
+> [!NOTE]
 > **External modules**
 >
 > Some sidebar items open new tabs or external services rather than rendering inside the main Orion workspace. `CTI Graph`, `Social Intel`, `Onion Link`, `Whistle Blowing`, and `Documentation` may behave this way depending on feature and deployment setup.
 
+> [!TIP]
 > **Recommended starting point**
 >
 > New users should begin with `Homepage`, `General Intelligence`, `Data Breach`, and `Stealer Logs` before moving into graph tools, tenant administration, or system administration.
 
 ---
 
-← Previous: [User Manual](User-Manual) · Next: [Orion Mail](Orion-Mail) →
+← [User Manual](User-Manual) · [Orion Mail](Orion-Mail) →

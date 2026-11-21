@@ -1,14 +1,17 @@
+> [!TIP]
 > **Scope**
 >
 > This page documents Orion Intelligence security controls, operational safeguards, and SOC 2 Security readiness notes for the platform documentation set.
 
+> [!NOTE]
 > **Relationship to Organizational Policies**
 >
 > Genesis Technologies maintains its organizational security requirements through internal organizational policies. Those policies are the governing requirements; this page and the related Developer Documentation, User Manual, API Documentation, and operational records describe the implementation procedures, technical controls, system architecture, and operational safeguards that support them.
 >
 > The policy and control documentation primarily supports readiness for the SOC 2 Security and Availability Trust Services Categories. Additional Trust Services Criteria apply only when they are included in the formally approved examination scope. This documentation supports readiness and evidence collection; it does not represent a claim of SOC 2 certification without an independent examination.
 
-**Contents**
+<details>
+<summary><strong>Contents</strong></summary>
 
 - [3.1 Security Overview](#31-security-overview)
   - [Overview](#overview)
@@ -177,6 +180,8 @@
   - [Disaster Recovery Flow](#disaster-recovery-flow)
   - [Recovery Validation](#recovery-validation)
   - [Disaster Recovery Summary](#disaster-recovery-summary)
+
+</details>
 
 ## 3.1 Security Overview
 
@@ -941,6 +946,7 @@ Create a system recovery point, retain or export the required copy, inspect its 
 
 See the [user backup guide](Orion-Core#backup-and-restore) for creation, permissions, export statistics, import, maintenance, and troubleshooting. Keep application recovery instructions separate from deployment-specific hosting-provider disaster recovery.
 
+> [!NOTE]
 > **SOC 2 Readiness Note**
 >
 > The following sections document operational and technical controls that support SOC 2 readiness and audit evidence collection. They should be treated as control documentation, not as a claim of SOC 2 certification unless validated through an independent SOC 2 audit.
@@ -1748,4 +1754,4 @@ Application backups provide data recovery points, while Docker and Docker Compos
 
 ---
 
-← Previous: [Developer Documentation](Developer-Documentation) · Next: [Organizational Security Policies](Organizational-Security-Policies) →
+← [Developer Documentation](Developer-Documentation) · [Organizational Security Policies](Organizational-Security-Policies) →

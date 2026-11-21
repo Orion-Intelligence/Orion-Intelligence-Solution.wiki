@@ -1,10 +1,12 @@
+> [!IMPORTANT]
 > **Policy authority**
 >
 > These policies define the organizational security requirements for Genesis Technologies and the Orion Intelligence platform. They are the governing policy layer for the implementation procedures, technical controls, and operational safeguards described throughout the Orion documentation.
 >
 > Policy approval, effective dates, exceptions, and review records must be maintained by the designated policy owner. This documentation supports SOC 2 readiness and evidence collection; it does not represent a claim of certification without an independent examination.
 
-**Contents**
+<details>
+<summary><strong>Contents</strong></summary>
 
 - [4.1 Information Security Policy](#41-information-security-policy)
   - [Document Control](#document-control)
@@ -240,6 +242,8 @@
   - [7. Policy Exceptions](#7-policy-exceptions-12)
   - [8. Policy Review](#8-policy-review-12)
   - [9. Compliance](#9-compliance-12)
+
+</details>
 
 ## 4.1 Information Security Policy
 
@@ -2141,4 +2145,4 @@ Failure to comply with this policy may result in investigation, corrective actio
 
 ---
 
-← Previous: [Security Documentation](Security-Documentation) · Next: [Swagger API Reference](Swagger-API-Reference) →
+← [Security Documentation](Security-Documentation) · [Swagger API Reference](Swagger-API-Reference) →

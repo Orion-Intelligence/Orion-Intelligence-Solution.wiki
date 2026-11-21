@@ -1,3 +1,4 @@
+> [!TIP]
 > **Scope**
 >
 > This page introduces the major Orion product modules and explains how they fit together. It is written as a product map, not a step-by-step user manual and not a low-level developer reference.
@@ -15,7 +16,8 @@ Orion Intelligence is organized as a group of connected investigation modules ra
 
 This document explains what each module is for and when to use it.
 
-**Contents**
+<details>
+<summary><strong>Contents</strong></summary>
 
 - [About This Guide](#about-this-guide)
 - [How To Read The Platform](#how-to-read-the-platform)
@@ -85,6 +87,8 @@ This document explains what each module is for and when to use it.
   - [Start Here If You Need Relationships](#start-here-if-you-need-relationships)
   - [Start Here If You Need Governance Or Administration](#start-here-if-you-need-governance-or-administration)
 - [Related Documents](#related-documents)
+
+</details>
 
 ## How To Read The Platform
 
@@ -702,4 +706,4 @@ Use:
 
 ---
 
-← Previous: [Orion Platform](Orion-Platform) · Next: [User Manual](User-Manual) →
+← [Orion Platform](Orion-Platform) · [User Manual](User-Manual) →
